@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Suci ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+
+:root {
+    --pink: #e99bb9;
+    --soft: #fff1f5;
+    --purple: #aa91c9;
+    --dark: #553d58;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fff8fa;
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+button { font-family: inherit; cursor: pointer; }
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px 20px;
+    position: relative;
+    background:
+      radial-gradient(circle at 15% 20%, #f8d9e6, transparent 35%),
+      radial-gradient(circle at 85% 75%, #e9def7, transparent 35%),
+      linear-gradient(135deg, #fff8fa, #fceaf2);
+}
+
+.hero-content {
+    max-width: 700px;
+    animation: fadeUp 1.5s ease;
+}
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 11px;
+    color: #bb789b;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 10vw, 85px);
+    color: #b66e94;
+    margin: 25px 0 10px;
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    display: block;
+    font-style: italic;
+    color: #9276b4;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #846c83;
+    margin: 20px auto;
+}
+
+.main-btn {
+    border: none;
+    border-radius: 40px;
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #d98caf, #a98ac9);
+    color: white;
+    box-shadow: 0 8px 25px #dba5c466;
+    transition: .3s;
+}
+
+.main-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px #dba5c488;
+}
+
+.section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 6vw, 43px);
+    color: #ae769b;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #927e91;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.message-card {
+    max-width: 680px;
+    margin: auto;
+    padding: 40px 30px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px #c994ac1b;
+    border: 1px solid #f8e6ed;
+}
+
+.message-card .icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.message-card p {
+    line-height: 2;
+    color: #806d7d;
+    font-size: 15px;
+}
+
+.gallery {
+    background: linear-gradient(180deg, #fff8fa, #f9eff8);
+}
+
+.gallery-grid {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.photo {
+    height: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #f4dce8;
+    box-shadow: 0 10px 30px #b98ba522;
+    transition: .4s;
+}
+
+.photo:hover {
+    transform: translateY(-8px) rotate(1deg);
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.photo:hover img { transform: scale(1.06); }
+
+.letter {
+    max-width: 650px;
+    margin: auto;
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 25px;
+    border: 1px solid #f3dce8;
+    text-align: left;
+    line-height: 2;
+    box-shadow: 0 12px 40px #b98ba51a;
+}
+
+.letter h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #b7779a;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    color: #816e7f;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.surprise {
+    background: linear-gradient(135deg, #f9e5ee, #eee5f8);
+}
+
+.hidden-message {
+    display: none;
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 30px;
+    border-radius: 22px;
+    background: #ffffffd9;
+    animation: fadeUp 1s ease;
+}
+
+.hidden-message h3 {
+    color: #b56d98;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hidden-message p {
+    line-height: 1.9;
+}
+
+footer {
+    padding: 30px 20px;
+    text-align: center;
+    color: #a9879d;
+    font-size: 13px;
+}
+
+.music-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 10;
+    border: none;
+    background: #bd87a9;
+    color: white;
+    padding: 13px 19px;
+    border-radius: 30px;
+    box-shadow: 0 5px 20px #9e729d55;
+}
+
+.float {
+    position: fixed;
+    top: -40px;
+    z-index: 5;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 650px) {
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .photo { height: 220px; }
+    .section { padding: 65px 18px; }
+}
+
+@media(max-width: 400px) {
+    .gallery-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HALAMAN PEMBUKA -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
+
+        <h1>Happy Birthday <span>Suci ♡</span></h1>
+
+        <p>
+            Hari ini adalah hari yang istimewa.
+            Ada seseorang yang sedang merayakan
+            bertambahnya usia, dan seseorang itu
+            adalah kamu.
+        </p>
+
+        <button class="main-btn"
+            onclick="document.getElementById('ucapan').scrollIntoView()">
+            Open Your Surprise ♡
+        </button>
+    </div>
+</section>
+
+<!-- UCAPAN -->
+<section class="section" id="ucapan">
+    <h2 class="section-title">A Little Wish For You</h2>
+    <p class="subtitle">Beberapa kata sederhana untuk hari spesialmu.</p>
+
+    <div class="message-card">
+        <div class="icon">🌷</div>
+
+        <p>
+            Selamat ulang tahun ayang yang ke-24, Suci Fitrah Damayanti! ♡
+            <br><br>
+            Semoga di usia yang baru ini, kamu selalu
+            diberikan kesehatan, kebahagiaan, dan
+            kemudahan dalam setiap langkah.
+            <br><br>
+            Semoga semua hal baik yang sedang kamu
+            perjuangkan bisa menjadi kenyataan.
+            Jangan lupa untuk selalu tersenyum
+            dan menghargai setiap proses dalam hidupmu.
+        </p>
+    </div>
+</section>
+
+<!-- GALERI FOTO -->
+<section class="section gallery">
+    <h2 class="section-title">Our Little Gallery</h2>
+    <p class="subtitle">A collection of beautiful moments ♡</p>
+
+    <div class="gallery-grid">
+        <div class="photo">
+            <img src="images/foto1.jpeg" alt="Kenangan 1">
+        </div>
+
+        <div class="photo">
+            <img src="images/foto2.jpeg" alt="Kenangan 2">
+        </div>
+
+        <div class="photo">
+            <img src="images/foto3.jpeg" alt="Kenangan 3">
+        </div>
+    </div>
+</section>
+
+<!-- SURAT -->
+<section class="section">
+    <h2 class="section-title">A Letter For You</h2>
+    <p class="subtitle">A little note from the heart.</p>
+
+    <div class="letter">
+        <h3>Dear Suci, ♡</h3>
+
+        <p>
+            Di hari ulang tahunmu ini, aku ingin
+            mengucapkan terima kasih karena sudah
+            menjadi bagian dari cerita yang indah.
+        </p>
+
+        <p>
+            Aku berharap hari-harimu ke depan
+            dipenuhi banyak alasan untuk bahagia.
+            Semoga kamu selalu dikelilingi orang-orang
+            yang menyayangimu dan mendukung impianmu.
+        </p>
+
+        <p>
+            Tetaplah menjadi Suci yang penuh semangat,
+            baik hati, dan selalu punya alasan
+            untuk tersenyum.
+        </p>
+
+        <p>
+            With lots of wishes and happiness,
+            <br>
+            Someone who cares about you. ♡
+        </p>
+    </div>
+</section>
+
+<!-- KEJUTAN -->
+<section class="section surprise">
+    <h2 class="section-title">One Last Surprise</h2>
+
+    <p class="subtitle">
+        Ada satu pesan lagi yang menunggumu.
+    </p>
+
+    <button class="main-btn" onclick="openSurprise()">
+        Open My Gift 🎁
+    </button>
+
+    <div class="hidden-message" id="hiddenMessage">
+        <h3>Surprise, Suci! 💗</h3>
+
+        <p>
+            Selamat ulang tahun sekali lagi!
+            <br><br>
+            Semoga hari ini menjadi salah satu
+            kenangan yang menyenangkan untukmu.
+            Semoga tahun ini membawa lebih banyak
+            kebahagiaan, pengalaman indah,
+            dan impian yang tercapai.
+            <br><br>
+            You deserve all the beautiful things
+            in this world. ♡
+        </p>
+
+        <div style="font-size:40px;margin-top:15px">
+            🎂 💐 💗
+        </div>
+    </div>
+</section>
+
+<footer>
+    Made with ♡ for Suci Fitrah Damayanti
+    <br>
+    A little birthday surprise.
+</footer>
+
+<!-- MUSIK -->
+<audio id="music" loop>
+    <source src="music/musik.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+    ♫ Play Music
+</button>
+
+<script>
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play().then(() => {
+            musicBtn.innerHTML = "♫ Pause Music";
+        }).catch(() => {
+            alert("Pastikan file music/musik.mp3 tersedia.");
+        });
+    } else {
+        music.pause();
+        musicBtn.innerHTML = "♫ Play Music";
+    }
+}
+
+// Animasi dekorasi melayang
+function createFloat() {
+    const item = document.createElement("div");
+    item.className = "float";
+
+    const symbols = ["♡", "🌸", "✨", "💗"];
+    item.innerText = symbols[
+        Math.floor(Math.random() * symbols.length)
+    ];
+
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.fontSize = (15 + Math.random() * 20) + "px";
+    item.style.animationDuration = (5 + Math.random() * 6) + "s";
+
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(), 11000);
+}
+
+setInterval(createFloat, 700);
+
+// Kejutan dan konfeti
+function openSurprise() {
+    document.getElementById("hiddenMessage").style.display = "block";
+
+    for (let i = 0; i < 65; i++) {
+        const confetti = document.createElement("div");
+        confetti.className = "float";
+        confetti.innerText = ["🎉", "💗", "✨", "🌸"][
+            Math.floor(Math.random() * 4)
+        ];
+
+        confetti.style.left = Math.random() * 100 + "vw";
+        confetti.style.animationDuration = (3 + Math.random() * 4) + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => confetti.remove(), 7500);
+    }
+
+    document.getElementById("hiddenMessage").scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+</script>
+
+</body>
+</html>
